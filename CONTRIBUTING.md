@@ -67,8 +67,8 @@ Decisions and results live on the issue or PR, not in chat. Chat is for "please 
   callers instead.
 - Dependencies: latest stable release that is at least 3 days old; major upgrades in their own PR; never add a
   dependency for what a few lines can do.
-- Mark the PR ready (and comment `[DONE]`) only when checks pass. CI runs on ready PRs; a draft gets CI only
-  with the `run-ci` label.
+- Mark the PR ready (and comment `[DONE]`) only when checks pass. CI (GitHub Actions) runs on every push to a
+  pull request, draft or not, so push in batches, not after every commit.
 
 ## 7. Review
 
